@@ -1,0 +1,5 @@
+'''WIKI'''
+
+Welcome to the Backtrack wiki!
+
+This Wiki Was created to help you fix error/or install any program on [[BackTrack]] :)
