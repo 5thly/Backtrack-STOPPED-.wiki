@@ -1,0 +1,18 @@
+'''BackTrack'''
+
+'''BackTrack Name Origin'''
+
+I think many of you was thinking i just get this name from BackTrack Distro isnt it?
+No, I get it because i want to try to make a tracking script..
+
+So, i think the track name is so simple and try to get another synonym of tracking
+
+and there it is, i get this name..
+
+'''BackTrack Goal'''
+
+BackTrack was created by me to be tracking and do pentest work as how i already thought you on the first page of this repo.
+
+Not just that, i also create this terminal to be the most superior terminal ever that i've been used..
+
+BackTrack also created to be the most lightweight terminal and very-friendly with the user itself.
