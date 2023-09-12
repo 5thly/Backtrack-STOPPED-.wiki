@@ -1,5 +1,15 @@
-'''WIKI'''
+'''[[WIKI]]'''
 
-Welcome to the Backtrack wiki!
+''Welcome to the 5TH Wiki!''
 
-  This Wiki Was created to help you fix error/or install any program on [[BackTrack]] :)
+''This Wiki Purpose : ''
+
+*This Wiki Was created to help you finding what things that you need in case to solve any problem :)
+
+*Everyone can change and create a new pages
+
+*To help people finding a solution for some cases
+
+''Pustaka Yang Tersedia''
+
+*[[Bab:1 Sejarah]]
