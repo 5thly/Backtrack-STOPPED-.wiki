@@ -4,12 +4,16 @@
 
 ''This Wiki Purpose : ''
 
-*This Wiki Was created to help you finding what things that you need in case to solve any problem :)
+*''This Wiki Was created to help you finding what things that you need in case to solve any problem :)''
 
-*Everyone can change and create a new pages
+*''Everyone can change and create a new pages''
 
-*To help people finding a solution for some cases
+*''To help people finding a solution for some cases''
 
-''Pustaka Yang Tersedia''
+*''Jika link tersebut berwarna merah, bermakna ia masih lagi belum tersedia/tertulis, anda boleh mencurahkan ilmu dan pengetahuan demi orang lain dengan menulis apa yang anda tahu di dalam page tersebut :)''
+
+''Pustaka''
 
 *[[Bab:1 Sejarah]]
+*[[Bab:2 Sejarah]]
+*[[Bab:7 Geografi]]
