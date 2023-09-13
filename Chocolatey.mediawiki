@@ -1,0 +1,8 @@
+''Chocolatey merupakan open-source software yang digunakan untuk memuat turun pakej-pakej tertentu di dalam windows powershell.''
+=''Cara Muat-Turun''=
+''Membypass Policy''
+  Set-ExecutionPolicy Bypass -Scope Process
+''Memuat-turun pakej Chocolatey''
+  Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1')) 
+''Mengerjakan Chocolatey''
+  Choco install NamaPakej -y
